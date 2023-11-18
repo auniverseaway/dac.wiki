@@ -31,7 +31,21 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 3. Provide a path to have instant content previews.
 
 ## Dark Alley status:
+
 After much research, the Dark Alley POC is done. The next phase is to provide enough MVP features to entice a pilot customer there are enough benefits to make the switch.
+
+
+1. POC - Done
+2. Pilot - Not done
+3. Collect pilot feedback & iterate - Not done
+4. Security, privacy, etc. review. - Not done
+5. Customer #2. - Not done
+
+### Getting to the pilot:
+1. Editor - still needs a tremendous amount of work
+2. IMS Authentication
+3. Browser - pivot to Web Components, support all common ops: move, delete, replace, etc.
+4. DAC / DAS - Better separation between the editor and the Worker
 
 ## Research
 1. What type of content repository? ~Filesystem~, ~Sling / AEM~, ~MongoDB~, ~Azure Blob Storage~, S3 / R2.
@@ -42,7 +56,7 @@ After much research, the Dark Alley POC is done. The next phase is to provide en
 
 "Never build your house on someone else's land."
 
-"Think of Word + AEM like Dreamweaver." - Making a single change across thousands of documents will require a lot of work. No (easy) automations exist.
+"Think of Word + AEM like Dreamweaver." - Making a single change across thousands of documents will require a lot of work. No (easy + fast) automations exist.
 
 "For not needing to train people on Word, we sure do a lot of training." - The complexity of authoring is in the project knowledge, not the UI of the editor. Often there is training to say what buttons in Word can or cannot impact a page.
 
