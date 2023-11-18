@@ -11,7 +11,7 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 
 1. An S3-compatible content repository for docs, sheets, media, etc.
 2. A friendly browsing interface for said content repository.
-3. A friendly editing interface for said docs.
+3. A friendly document-based authoring interface for said docs.
 
 ## Dark Alley is not:
 
