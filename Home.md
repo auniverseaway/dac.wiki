@@ -18,6 +18,7 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 1. A WYYSIWYG editor.
 2. A markdown editor.
 3. A SharePoint / Google Drive replacement.
+4. A high availability system meant for direct web traffic.
 
 ## Dark Alley is inspired by:
 
