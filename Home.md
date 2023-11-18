@@ -35,7 +35,7 @@ After much research, the Dark Alley POC is done. The next phase is to provide en
 
 ## Research
 1. What type of content repository? ~Filesystem~, ~Sling / AEM~, ~MongoDB~, ~Azure Blob Storage~, S3 / R2.
-2. What editor? CKEditor, ~WYSIWYGHTML~, ~TinyMCE~, ProseMirror. - A relatively sane API with a lot of prior art, examples, plugins, collaborative features, comments, etc. You just have to build it all. Maybe most importantly is the UX is 100% customizable to provide an experience Adobe customers are used to.
+2. What editor? ~CKEditor~, ~WYSIWYGHTML~, ~TinyMCE~, ProseMirror. - A relatively sane API with a lot of prior art, examples, plugins, collaborative features, comments, etc. You just have to build it all. Maybe most importantly is the UX is 100% customizable to provide an experience Adobe customers are used to.
 
 ## FAQ
 ### What started this?
