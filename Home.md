@@ -31,10 +31,16 @@ While Microsoft SharePoint and Google Drive solve many common repository needs (
 2. Get feature parity with Word editing. Including muscle memory behaviors like keyboard shortcuts.
 3. Provide a path to have instant content previews.
 
+## Dark Alley principles:
+1. No markdown. - Markdown is great for viewing and writing, but provides a poor developer experience when considering different flavors and the ubiquity of DOM APIs.
+2. Un-apologetically a document-based editor.
+3. The server should be as dumb as possible. The goal is to serve static (html) files with no manipulation.
+4. Build like it will last 20 years. Prototype like it won't last more than 20 days.
+5. If it doesn't work on mobile, it doesn't exist.
+
 ## Dark Alley status:
 
 After much research, the Dark Alley POC is done. The next phase is to provide enough MVP features to entice a pilot customer there are enough benefits to make the switch.
-
 
 1. POC - Done
 2. Pilot - Not done
@@ -61,7 +67,9 @@ After much research, the Dark Alley POC is done. The next phase is to provide en
 
 "For not needing to train people on Word, we sure do a lot of training." - The complexity of authoring is in the project knowledge, not the UI of the editor. Often there is training to say what buttons in Word can or cannot impact a page.
 
-Frustrations with MS Graph API + un-fixable SharePoint versioning limits + not enough innovation in Word for common tasks (linking images)
+"Funny how applying rate limits to the wrong people can spur innovation." - Frustrations with MS Graph API + un-fixable SharePoint versioning limits + not enough innovation in Word for common tasks (linking images)
+
+"What happens first? Word and SharePoint become suitable for our needs or we build our needs."
 
 ### Why the name Dark Alley?
 1. Anyone who is crazy enough to attempt this should realize this is a very dark alley to go down. For every pain point you may solve, you will create several others... "You can now link images, but versioning doesn't exist at all."
