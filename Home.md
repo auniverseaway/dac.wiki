@@ -1,4 +1,4 @@
-# Dark Alley
+# Dark Alley - One Page
 
 ## Abstract
 Dark Alley aims to be a first-class citizen and content provider to AEM Edge Delivery Services. It aims to provide a fully integrated and authenticated experience for common tasks that are hyper-specific to WCMS needs.
