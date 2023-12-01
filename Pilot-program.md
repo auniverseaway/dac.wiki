@@ -32,3 +32,4 @@ Context shifting between Word authoring and Dark Alley authoring is not ideal. T
 1. Customer Stories - A smaller sub-section of business.adobe.com that has a relatively isolated creator base.
 2. Adobe Marketing Hub - A product site that has extremely low volume of page content and no major ACL needs. The creators are largely engineers building shell pages to store SPAs.
 3. HelpX - The volume of content (1.6m docs) combined with a longer go-live schedule combined with single source asset needs makes this project another good fit.
+4. Events - Stitching mixed content sources together (Rainfocus, classically authored, etc.) makes great use of Dark Alley's API. The likely small and isolated authoring team would be another benefit.
