@@ -30,5 +30,5 @@ Context shifting between Word authoring and Dark Alley authoring is not ideal. T
 ### Pilot Candidates
 
 1. Customer Stories - A smaller sub-section of business.adobe.com that has a relatively isolated creator base.
-2. Adobe Marketing Hub - A product site that has extremely low volume of content and no ACL needs.
+2. Adobe Marketing Hub - A product site that has extremely low volume of content and no major ACL needs. The creators are largely engineers building shell pages to store SPAs.
 3. HelpX - The volume of content (1.6m docs) combined with a longer go-live schedule combined with single source asset needs makes this project another good fit.
