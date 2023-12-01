@@ -1,6 +1,6 @@
 Getting a pilot customer is a critical next step.
 
-### Pilot Features
+### Pre-Pilot
 
 * Authentication
 * API
@@ -12,7 +12,6 @@ Getting a pilot customer is a critical next step.
 
 * Authorization (ACLs)
 * Search / indexing
-* UI extensibility
 
 ### What makes a good pilot customer?
 
